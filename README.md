@@ -46,7 +46,3 @@ In Assignment 1 these were written by hand:
 5. Setting `Content-Type` and calling `JSON.stringify` for each response: `res.json()`.
 6. Wrapping handlers in `try/catch`: Express 5 passes errors from async functions to the error handler.
 
-## AI usage statement
-
-I used Claude (Anthropic) to generate the project code, the sample data, the Postman collection and this README.
-# wweebb2
